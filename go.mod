@@ -1,6 +1,6 @@
 module github.com/ivanklee86/releash
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/Unleash/unleash-go-sdk/v6 v6.5.1
