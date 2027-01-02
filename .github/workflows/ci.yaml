@@ -85,9 +85,9 @@ jobs:
       with:
         persist-credentials: false
     - name: Run prek hooks
-      uses: j178/prek-action@7b101f8338a08d2bd6fdb3625e4e7692428763a3 # v3.1.1
+      uses: j178/prek-action@a823005f58e444f53aa44082571ac2cc45c38a87 # v3.1.3
       with:
-        prek-version: v0.5.12 # github-releases/j178/prek
+        prek-version: v0.6.2 # github-releases/j178/prek
 
   integration:
     # Unit and integration tests against the compose stack, with a JUnit report and coverage.
